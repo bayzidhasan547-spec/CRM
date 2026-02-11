@@ -1,0 +1,7 @@
+{
+  "name": "OmniCRM - E-commerce Operations & Sales Management",
+  "description": "A powerful, modern, and user-friendly web application designed for e-commerce businesses to manage orders, customer relations, products, expenses, and sales performance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
